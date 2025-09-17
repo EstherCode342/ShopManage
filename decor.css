@@ -1,0 +1,36 @@
+body {
+  display: flex;
+  justify-content: center;  /* centre horizontalement */
+  align-items: center;      /* centre verticalement */
+  height: 100vh;            /* prend toute la hauteur de la page */
+  margin: 0;
+  background: #f2f2f2;      /* optionnel : petit fond gris clair */
+}
+
+.forme {
+  background: #fff;          /* fond blanc */
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* petite ombre douce */
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px; /* largeur fixe pour bien centrer */
+}
+
+form label {
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  display: block;
+}
+
+form input, 
+form select, 
+form button {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
